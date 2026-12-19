@@ -1,0 +1,13 @@
+doc_id,issuer,fiscal_year,metric,value,scale,currency,page,row,footnote
+ACRN-2024,ACRN,2024,revenue,110.25,million,USD,3,1,Original synthetic consolidated figure; not an audited filing.
+ACRN-2024,ACRN,2024,operating_income,22.10,million,USD,3,2,Original synthetic consolidated figure; not an audited filing.
+ACRN-2024,ACRN,2024,net_income,17.45,million,USD,3,3,Original synthetic consolidated figure; not an audited filing.
+ACRN-2025,ACRN,2025,revenue,125.50,million,USD,3,1,Original synthetic consolidated figure; not an audited filing.
+ACRN-2025,ACRN,2025,operating_income,26.25,million,USD,3,2,Original synthetic consolidated figure; not an audited filing.
+ACRN-2025,ACRN,2025,net_income,20.75,million,USD,3,3,Original synthetic consolidated figure; not an audited filing.
+BCON-2024,BCON,2024,revenue,780.00,million,EUR,3,1,Original synthetic consolidated figure; not an audited filing.
+BCON-2024,BCON,2024,operating_income,45.50,million,EUR,3,2,Original synthetic consolidated figure; not an audited filing.
+BCON-2024,BCON,2024,net_income,-2.25,million,EUR,3,3,Original synthetic consolidated figure; not an audited filing.
+BCON-2025,BCON,2025,revenue,825.75,million,EUR,3,1,Original synthetic consolidated figure; not an audited filing.
+BCON-2025,BCON,2025,operating_income,51.00,million,EUR,3,2,Original synthetic consolidated figure; not an audited filing.
+BCON-2025,BCON,2025,net_income,4.10,million,EUR,3,3,Original synthetic consolidated figure; not an audited filing.

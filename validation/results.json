@@ -1,0 +1,348 @@
+{
+  "workspace": "D:\\AI_Portfolio_13_Project_Kit\\portfolio_implementation\\financial-rag-jev",
+  "python": "3.11.9",
+  "tests_run": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "evaluation_exit_code": 0,
+  "evaluation": {
+    "cases": 16,
+    "passed": 16,
+    "experiments": [
+      {
+        "variant": "fixed",
+        "correct": 4,
+        "cases": 16,
+        "outcomes": [
+          {
+            "id": "ACRN-2024-revenue",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "ACRN-2024-operating_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "ACRN-2024-net_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "ACRN-2025-revenue",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "ACRN-2025-operating_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "ACRN-2025-net_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "BCON-2024-revenue",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "BCON-2024-operating_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "BCON-2024-net_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "BCON-2025-revenue",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "BCON-2025-operating_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "BCON-2025-net_income",
+            "passed": false,
+            "status": "abstained",
+            "reason": "intact_fact_not_retrieved"
+          },
+          {
+            "id": "negative-0",
+            "passed": true,
+            "status": "abstained",
+            "reason": "fact_not_in_corpus"
+          },
+          {
+            "id": "negative-1",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          },
+          {
+            "id": "negative-2",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          },
+          {
+            "id": "negative-3",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          }
+        ]
+      },
+      {
+        "variant": "table",
+        "correct": 16,
+        "cases": 16,
+        "outcomes": [
+          {
+            "id": "ACRN-2024-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2024-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2024-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2025-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2025-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2025-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2024-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2024-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2024-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2025-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2025-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2025-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "negative-0",
+            "passed": true,
+            "status": "abstained",
+            "reason": "fact_not_in_corpus"
+          },
+          {
+            "id": "negative-1",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          },
+          {
+            "id": "negative-2",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          },
+          {
+            "id": "negative-3",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          }
+        ]
+      },
+      {
+        "variant": "table_fake_rerank",
+        "correct": 16,
+        "cases": 16,
+        "outcomes": [
+          {
+            "id": "ACRN-2024-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2024-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2024-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2025-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2025-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "ACRN-2025-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2024-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2024-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2024-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2025-revenue",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2025-operating_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "BCON-2025-net_income",
+            "passed": true,
+            "status": "answered",
+            "reason": "validated_exact_financial_row"
+          },
+          {
+            "id": "negative-0",
+            "passed": true,
+            "status": "abstained",
+            "reason": "fact_not_in_corpus"
+          },
+          {
+            "id": "negative-1",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          },
+          {
+            "id": "negative-2",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          },
+          {
+            "id": "negative-3",
+            "passed": true,
+            "status": "abstained",
+            "reason": "ambiguous_or_missing_query_scope"
+          }
+        ]
+      }
+    ],
+    "corpus_id": "e2f3b38b7e9f030eb513a68a30236b799e63f0a5a2fe5142d533e2d65d75e4c0",
+    "dataset_id": "0bfb1bd41a4ca9cafcd9078c11632d30ac38273ed6fbfb3d82613ddb706f4d8f",
+    "edition": "jev",
+    "limit": "Exact synthetic figure/year/unit/citation checks. No CrossEncoder, Jev, learned semantic chunking or RAGAS model measurements."
+  },
+  "guard_events": {
+    "network": 0,
+    "process": 0,
+    "outside_write": 0,
+    "secret_read": 0
+  },
+  "source_frozen": true,
+  "sha256": {
+    ".gitignore": "a0e0986b74a666bef996f2a4d2788321aa0cf3eb8f79d1440ebf3956fa3cd59f",
+    "DEVELOPMENT_CHECKLIST.md": "33b0e80ce8be8d605379c6ae41e07f17b4dfc492265ae9b049f1685a96bfb92e",
+    "financial_rag.py": "c7a1d3106a226663c3c9f3660ba71cf0260750ab03d8026062ab0f3843417046",
+    "NOT_READY_FOR_PUBLICATION": "17764c5a223c5ea22b1b4cee2c6da21991abc1053b7af6f55cc5cbbb0b8d3c0e",
+    "PROJECT_BRIEF.md": "6a84abded828b8d03b945bcac127f42df6d3d71497bc351e8563f0f0064473ad",
+    "README.md": "94243b8efb88c6a874968f217afb6986ef85fb058b64f311bd473f5969413e0c",
+    "REFERENCE_PROVENANCE.md": "139737103762da248362305ffdbb0dd76f87020ca81328af42c5f67502a8f24e",
+    "data/evaluation.json": "eb8ef8a1285b38a7b6731067cb23ca94c0fd21a0195e59892593f3b0b9a60175",
+    "data/filings.csv": "e6da4a7a442e1127488e24a904ddd36ee3d7ac5ca1bb6879f5aadca4ff52746c",
+    "tests/test_financial_rag.py": "22287d2bbd615cfc2401591c54408bf0229dafdada37966ecc2bfd8cb8270962"
+  }
+}

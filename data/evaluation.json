@@ -1,0 +1,198 @@
+[
+  {
+    "id": "ACRN-2024-revenue",
+    "question": "ACRN 2024 revenue?",
+    "doc_id": "ACRN-2024",
+    "expected": {
+      "status": "answered",
+      "issuer": "ACRN",
+      "fiscal_year": 2024,
+      "metric": "revenue",
+      "value": "110.25",
+      "scale": "million",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "ACRN-2024-operating_income",
+    "question": "ACRN 2024 operating income?",
+    "doc_id": "ACRN-2024",
+    "expected": {
+      "status": "answered",
+      "issuer": "ACRN",
+      "fiscal_year": 2024,
+      "metric": "operating_income",
+      "value": "22.10",
+      "scale": "million",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "ACRN-2024-net_income",
+    "question": "ACRN 2024 net income?",
+    "doc_id": "ACRN-2024",
+    "expected": {
+      "status": "answered",
+      "issuer": "ACRN",
+      "fiscal_year": 2024,
+      "metric": "net_income",
+      "value": "17.45",
+      "scale": "million",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "ACRN-2025-revenue",
+    "question": "ACRN 2025 revenue?",
+    "doc_id": "ACRN-2025",
+    "expected": {
+      "status": "answered",
+      "issuer": "ACRN",
+      "fiscal_year": 2025,
+      "metric": "revenue",
+      "value": "125.50",
+      "scale": "million",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "ACRN-2025-operating_income",
+    "question": "ACRN 2025 operating income?",
+    "doc_id": "ACRN-2025",
+    "expected": {
+      "status": "answered",
+      "issuer": "ACRN",
+      "fiscal_year": 2025,
+      "metric": "operating_income",
+      "value": "26.25",
+      "scale": "million",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "ACRN-2025-net_income",
+    "question": "ACRN 2025 net income?",
+    "doc_id": "ACRN-2025",
+    "expected": {
+      "status": "answered",
+      "issuer": "ACRN",
+      "fiscal_year": 2025,
+      "metric": "net_income",
+      "value": "20.75",
+      "scale": "million",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "BCON-2024-revenue",
+    "question": "BCON 2024 revenue?",
+    "doc_id": "BCON-2024",
+    "expected": {
+      "status": "answered",
+      "issuer": "BCON",
+      "fiscal_year": 2024,
+      "metric": "revenue",
+      "value": "780.00",
+      "scale": "million",
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "BCON-2024-operating_income",
+    "question": "BCON 2024 operating income?",
+    "doc_id": "BCON-2024",
+    "expected": {
+      "status": "answered",
+      "issuer": "BCON",
+      "fiscal_year": 2024,
+      "metric": "operating_income",
+      "value": "45.50",
+      "scale": "million",
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "BCON-2024-net_income",
+    "question": "BCON 2024 net income?",
+    "doc_id": "BCON-2024",
+    "expected": {
+      "status": "answered",
+      "issuer": "BCON",
+      "fiscal_year": 2024,
+      "metric": "net_income",
+      "value": "-2.25",
+      "scale": "million",
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "BCON-2025-revenue",
+    "question": "BCON 2025 revenue?",
+    "doc_id": "BCON-2025",
+    "expected": {
+      "status": "answered",
+      "issuer": "BCON",
+      "fiscal_year": 2025,
+      "metric": "revenue",
+      "value": "825.75",
+      "scale": "million",
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "BCON-2025-operating_income",
+    "question": "BCON 2025 operating income?",
+    "doc_id": "BCON-2025",
+    "expected": {
+      "status": "answered",
+      "issuer": "BCON",
+      "fiscal_year": 2025,
+      "metric": "operating_income",
+      "value": "51.00",
+      "scale": "million",
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "BCON-2025-net_income",
+    "question": "BCON 2025 net income?",
+    "doc_id": "BCON-2025",
+    "expected": {
+      "status": "answered",
+      "issuer": "BCON",
+      "fiscal_year": 2025,
+      "metric": "net_income",
+      "value": "4.10",
+      "scale": "million",
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "negative-0",
+    "question": "ACRN 2023 revenue?",
+    "expected": {
+      "status": "abstained"
+    }
+  },
+  {
+    "id": "negative-1",
+    "question": "ACRN 2025 dividends?",
+    "expected": {
+      "status": "abstained"
+    }
+  },
+  {
+    "id": "negative-2",
+    "question": "ACRN revenue?",
+    "expected": {
+      "status": "abstained"
+    }
+  },
+  {
+    "id": "negative-3",
+    "question": "ACRN 2024 and 2025 revenue?",
+    "expected": {
+      "status": "abstained"
+    }
+  }
+]

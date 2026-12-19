@@ -1,0 +1,24 @@
+{
+  "repository_name": "financial-rag-jev",
+  "github_owner": "ghantaram4",
+  "module": "financial_rag",
+  "demo_arguments": [
+    "ask",
+    "ACRN 2025 revenue?"
+  ],
+  "release_scope": "original_offline_mvp",
+  "implementation_commit": "0891220cf961b5cb1c4235040f7ee4f007324583",
+  "description": "Offline financial evidence retrieval with exact figure/year/unit checks and a validated fake scoring contract. Real Jev/TypeSafe is disabled.",
+  "topics": [
+    "python",
+    "offline",
+    "rag",
+    "financial-data",
+    "data-validation",
+    "reranking"
+  ],
+  "prepared_license": "MIT",
+  "real_model_integration_complete": false,
+  "hosted_ci_executed": false,
+  "original_fixture_cases": 16
+}
